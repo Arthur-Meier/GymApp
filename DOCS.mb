@@ -1,0 +1,599 @@
+1. Cadastro e perfil do usuário
+
+Base de tudo.
+
+dados pessoais básicos
+idade, sexo, altura, peso
+objetivo principal: emagrecimento, hipertrofia, força, resistência, saúde, reabilitação, performance esportiva
+nível de experiência: iniciante, intermediário, avançado
+frequência de treino semanal
+disponibilidade de tempo por treino
+local de treino: academia, casa, ar livre
+equipamentos disponíveis
+restrições físicas, lesões, dores recorrentes
+preferências de treino
+hábitos de sono
+rotina de trabalho
+alimentação atual
+uso de suplementos
+medidas corporais iniciais
+fotos de progresso
+histórico de prática esportiva
+2. Definição de objetivos
+
+O app precisa entender com precisão o que o usuário quer.
+
+perder gordura
+ganhar massa muscular
+recomposição corporal
+ganhar força
+ganhar explosão
+melhorar mobilidade
+melhorar condicionamento
+melhorar postura
+melhorar saúde metabólica
+preparação para prova, competição ou esporte
+retorno pós-lesão
+manutenção física
+
+Também deve permitir:
+
+objetivo principal e secundário
+metas com prazo
+metas mensuráveis
+metas por grupo muscular
+metas de peso
+metas de percentual de gordura
+metas de carga
+metas de medidas corporais
+metas de consistência
+3. Avaliação física
+
+Esse é um dos pilares mais importantes.
+
+peso corporal
+altura
+IMC
+percentual de gordura
+massa magra
+massa gorda
+circunferências corporais
+dobras cutâneas
+relação cintura/quadril
+simetria corporal
+postura
+mobilidade
+flexibilidade
+testes de força
+testes de resistência
+testes cardiovasculares
+frequência cardíaca de repouso
+pressão arterial
+gasto calórico basal estimado
+gasto calórico diário estimado
+fotos comparativas
+evolução por período
+4. Planejamento de treino
+
+Aqui o app deixa de ser comum e começa a ficar indispensável.
+
+montagem de treino por objetivo
+treino por nível de experiência
+treino por disponibilidade de tempo
+treino por quantidade de dias na semana
+treino por divisão muscular
+treino full body
+treino upper/lower
+treino push/pull/legs
+treino ABC
+treino ABCD
+treino para casa
+treino com equipamentos limitados
+treino com halteres
+treino com barra
+treino em máquinas
+treino funcional
+treino de força
+treino de hipertrofia
+treino metabólico
+treino HIIT
+cardio programado
+treino para idosos
+treino para mulheres
+treino para atletas
+treino para iniciantes
+treino para obesidade
+treino para reabilitação com supervisão
+5. Estrutura detalhada do treino
+
+Cada exercício precisa ter profundidade.
+
+nome do exercício
+grupo muscular principal
+músculos secundários
+execução correta
+vídeo demonstrativo
+animação
+erros comuns
+dicas de postura
+amplitude
+cadência
+tempo sob tensão
+respiração
+carga recomendada
+número de séries
+número de repetições
+intervalo de descanso
+RPE
+RIR
+observações do treinador
+variações do exercício
+regressões para iniciantes
+progressões para avançados
+substituições por limitação ou falta de equipamento
+exercícios proibidos para determinadas restrições
+6. Biblioteca de exercícios
+
+Muito importante para retenção e utilidade real.
+
+exercícios para cada grupo muscular
+filtro por equipamento
+filtro por objetivo
+filtro por nível
+filtro por limitação física
+filtro por tipo de treino
+busca inteligente
+favoritos
+comparação entre exercícios
+substitutos equivalentes
+classificação por dificuldade
+classificação por segurança
+exercícios unilaterais e bilaterais
+exercícios compostos e isolados
+7. Progressão de cargas e desempenho
+
+Isso torna o app valioso de verdade.
+
+histórico por exercício
+carga usada
+repetições realizadas
+séries concluídas
+volume total
+melhor marca pessoal
+progressão semanal
+progressão mensal
+curva de evolução
+sugestão automática de progressão
+deload
+sobrecarga progressiva
+estagnação detectada
+alerta de regressão
+comparação entre treinos
+estimativa de 1RM
+cálculo de volume por músculo
+cálculo de intensidade
+cálculo de densidade do treino
+8. Cálculos indispensáveis
+
+Esse é um grande diferencial.
+
+Cálculos corporais
+IMC
+TMB
+GET
+percentual de gordura
+massa magra
+massa gorda
+FFMI
+relação cintura/quadril
+peso ideal estimado por objetivo
+projeção de evolução corporal
+Cálculos de treino
+volume total
+tonelagem
+intensidade média
+1RM estimado
+RPE/RIR conversion
+tempo total de treino
+densidade do treino
+volume por grupo muscular
+frequência de estímulo por músculo
+carga ótima estimada por faixa de repetições
+Cálculos nutricionais
+calorias de manutenção
+déficit calórico
+superávit calórico
+proteína por kg
+carboidrato por kg
+gordura por kg
+distribuição de macros
+hidratação diária recomendada
+necessidade calórica por objetivo
+Cálculos de performance
+pace
+VO2 estimado
+zonas cardíacas
+gasto calórico do treino
+recuperação estimada
+fadiga acumulada
+prontidão para treino
+9. Nutrição
+
+Mesmo que não seja o foco principal, precisa existir.
+
+plano alimentar
+meta calórica
+macros
+micronutrientes
+refeições
+horários
+registro alimentar
+leitura de rótulos
+banco de alimentos
+receitas fitness
+substituições alimentares
+cálculo automático de refeições
+dieta para cutting
+dieta para bulking
+dieta para manutenção
+dieta para recomposição
+água ingerida
+fibras
+sódio
+açúcar
+lembretes de alimentação
+10. Suplementação
+
+Muito relevante para esse público.
+
+cadastro de suplementos usados
+whey
+creatina
+pré-treino
+cafeína
+multivitamínico
+ômega 3
+eletrólitos
+hipercalórico
+proteína vegetal
+glutamina
+beta alanina
+dosagem
+horários
+lembretes
+observações
+efeitos percebidos
+custo mensal com suplementos
+11. Sono e recuperação
+
+App sério de treino precisa acompanhar isso.
+
+horas dormidas
+qualidade do sono
+horário de dormir
+horário de acordar
+despertares noturnos
+recuperação subjetiva
+dor muscular
+fadiga
+estresse
+humor
+disposição
+prontidão para treinar
+recomendação de descanso
+dias de descanso
+mobilidade e alongamento
+recuperação ativa
+descarga de treino
+12. Cardio e condicionamento
+
+Não pode ficar de fora.
+
+caminhada
+corrida
+bike
+escada
+remo
+HIIT
+LISS
+zonas de frequência cardíaca
+distância
+tempo
+calorias estimadas
+evolução do condicionamento
+metas de cardio
+integração com relógios e wearables
+13. Hábitos e rotina
+
+Ajuda muito na retenção do usuário.
+
+check-in diário
+água
+sono
+treino
+passos
+alimentação
+suplemento
+humor
+energia
+disciplina
+streak de consistência
+calendário de hábitos
+metas semanais
+14. Agenda e planejamento
+
+Essencial para fazer o app entrar na rotina da pessoa.
+
+agenda de treinos
+planejamento semanal
+planejamento mensal
+lembretes
+reagendamento
+faltas
+treinos concluídos
+treino do dia
+próximo treino
+calendário de avaliação física
+calendário de refeição livre
+calendário de deload
+15. Monitoramento de saúde
+
+Para dar mais segurança.
+
+dores recorrentes
+articulações sensíveis
+histórico de lesão
+restrições médicas
+uso de medicamentos
+pressão arterial
+frequência cardíaca
+glicemia, se aplicável
+sintomas durante treino
+alertas de risco
+orientações de segurança
+16. Gamificação
+
+Ajuda muito a tornar o app viciante no bom sentido.
+
+streaks
+metas batidas
+níveis
+conquistas
+medalhas
+ranking pessoal
+desafios
+missões diárias
+missões semanais
+evolução visual
+recompensa por constância
+17. Comunidade
+
+Pode ser extremamente forte.
+
+feed de progresso
+compartilhar treino
+compartilhar recordes
+grupo de amigos
+desafios em grupo
+ranking entre amigos
+comentários
+curtidas
+comunidade por objetivo
+comunidade por academia
+comunidade por treinador
+18. Área para personal trainer
+
+Se quiser atingir profissionais, isso muda o jogo.
+
+cadastro de alunos
+avaliação inicial
+prescrição de treinos
+atualização de fichas
+acompanhamento de evolução
+comentários por treino
+feedback remoto
+controle de aderência
+comparação entre alunos
+alertas de baixa frequência
+comunicação direta
+histórico completo do aluno
+exportação de relatórios
+agenda de atendimentos
+cobrança e assinatura
+plano de consultoria online
+19. Área para academias
+
+Se quiser vender B2B também.
+
+cadastro de alunos
+cadastro de professores
+fichas padronizadas
+acompanhamento de frequência
+integração com catraca
+comunicação com alunos
+campanhas internas
+desafios da academia
+ranking interno
+indicadores de retenção
+relatórios gerenciais
+20. Inteligência artificial
+
+Aqui está o potencial de diferencial real.
+
+montar treino automaticamente
+ajustar treino com base no progresso
+sugerir progressão de carga
+sugerir substituições
+detectar platô
+alertar volume excessivo
+alertar recuperação insuficiente
+recomendar cardio
+recomendar descanso
+analisar consistência
+responder dúvidas sobre exercícios
+analisar dieta
+gerar insights personalizados
+gerar plano semanal inteligente
+prever risco de abandono
+prever risco de overtraining
+21. Relatórios e analytics
+
+Importantíssimo para sensação de valor.
+
+evolução do peso
+evolução das medidas
+evolução de cargas
+evolução por músculo
+evolução do percentual de gordura
+frequência de treino
+adesão ao plano
+volume semanal
+regularidade
+dias perdidos
+horários mais produtivos
+comparativos mensais
+comparativos trimestrais
+relatórios para trainer
+relatórios em PDF
+exportação
+22. Integrações
+
+Muito importante para tornar o app realmente útil.
+
+Apple Health
+Google Fit
+Samsung Health
+Garmin
+Fitbit
+relógios esportivos
+balanças inteligentes
+smartbands
+apps de dieta
+apps de corrida
+calendário
+notificações push
+câmera para fotos de evolução
+leitor de código de barras para alimentos
+23. Conteúdo educacional
+
+Ajuda retenção e autoridade.
+
+base de conhecimento sobre treino
+explicação sobre hipertrofia
+explicação sobre emagrecimento
+execução correta de exercícios
+séries, repetições e descanso
+progressão de carga
+dieta e macros
+recuperação
+lesões comuns
+mitos da academia
+perguntas frequentes
+artigos
+vídeos
+trilhas de aprendizado
+24. Motivação e suporte psicológico leve
+
+Sem entrar em área clínica, mas ajudando muito.
+
+metas realistas
+acompanhamento de consistência
+lembretes motivacionais
+reforço positivo
+comparação do usuário com ele mesmo
+marcos de evolução
+diário de percepção corporal
+diário de energia
+diário de treino
+25. Personalização extrema
+
+Quanto mais personalizável, mais indispensável.
+
+layout personalizado
+metas personalizadas
+treino personalizado
+nível de detalhe do app
+modo iniciante
+modo avançado
+preferências de unidades
+temas
+notificações configuráveis
+idioma
+privacidade dos dados
+26. Monetização e modelos de negócio
+
+Você precisa pensar nisso desde o início.
+
+plano gratuito
+plano premium
+assinatura para aluno
+assinatura para trainer
+assinatura para academia
+compra de consultoria dentro do app
+marketplace de treinos
+marketplace de dietas
+venda de desafios
+venda de conteúdo premium
+27. Segurança e privacidade
+
+Fundamental.
+
+proteção de dados pessoais
+autenticação
+biometria
+backup em nuvem
+criptografia
+consentimento para uso de dados
+LGPD
+controle de compartilhamento
+exportação e exclusão de conta
+28. Funcionalidades realmente “indispensáveis”
+
+Se eu tivesse que separar o que mais faz o usuário depender do app, seriam estas:
+
+treino do dia com execução clara
+registro rápido de treino
+progressão automática de cargas
+histórico completo
+cálculos corporais e nutricionais
+acompanhamento de evolução visual e numérica
+lembretes e rotina
+inteligência para ajustar treino
+área para personal acompanhar
+integração com saúde e wearables
+relatórios de evolução
+sugestão automática baseada em dados reais do usuário
+29. Estrutura ideal de módulos do app
+
+Em nível de produto, eu dividiria assim:
+
+Módulo de Perfil
+Módulo de Objetivos
+Módulo de Avaliação Física
+Módulo de Treinos
+Módulo de Exercícios
+Módulo de Progressão
+Módulo de Nutrição
+Módulo de Suplementação
+Módulo de Sono e Recuperação
+Módulo de Cardio
+Módulo de Hábitos
+Módulo de Agenda
+Módulo de Relatórios
+Módulo de IA
+Módulo Social
+Módulo do Personal Trainer
+Módulo da Academia
+Módulo de Configurações e Segurança
+30. O que faria esse app se destacar de verdade
+
+Para não virar “mais um app de treino”, ele deveria unir:
+
+treino
+nutrição
+recuperação
+cálculos avançados
+acompanhamento real de progresso
+personalização inteligente
+ferramentas para alunos e treinadores
+interface muito rápida para uso dentro da academia
